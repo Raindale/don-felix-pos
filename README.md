@@ -2,9 +2,9 @@
 A Java Swing desktop POS (point-of-sale) application built for the fictional restaurant Don Felix Sizzlers, featuring real-time input validation, a categorized food menu, order management, cash-based checkout with change calculation, receipt generation, and full CRUD persistence to an Oracle database. 
 
 ## Tech Stack 
-Language: Java (Swing for UI)
-Database: Oracle Database (JDBC via oracle.jdbc.OracleDriver)
-Architecture: Simple layered structure — UI classes (LogIn, FoodMenu2, UserInfo) + data layer (DatabaseConnection, OrderDAO)
+- Language: Java (Swing for UI)
+- Database: Oracle Database (JDBC)
+- Architecture: Simple layered structure + data layer 
 
 ## System Preview
 
