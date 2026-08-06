@@ -6,7 +6,7 @@ Language: Java (Swing for UI)
 Database: Oracle Database (JDBC via oracle.jdbc.OracleDriver)
 Architecture: Simple layered structure — UI classes (LogIn, FoodMenu2, UserInfo) + data layer (DatabaseConnection, OrderDAO)
 
-## Screenshots
+## System Preview
 
 <img width="697" height="407" alt="image" src="https://github.com/user-attachments/assets/d93687c4-8db0-4400-a8e3-2bfe381bf6a1" />
 
