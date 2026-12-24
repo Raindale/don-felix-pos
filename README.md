@@ -12,4 +12,9 @@ A Java Swing desktop POS (point-of-sale) application built for the fictional res
 
 <img width="702" height="412" alt="image" src="https://github.com/user-attachments/assets/2d63bfad-ac69-495b-be58-593523e57c34" />
 
+## The Team
+
+Angelica R. Malabiga - Backend Developer
+Raindale Cleive S. Marquez - Backend Developer
+Francine Isabel Murro - Front-end Developer
 
