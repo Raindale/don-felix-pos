@@ -14,7 +14,7 @@ A Java Swing desktop POS (point-of-sale) application built for the fictional res
 
 ## The Team
 
-Angelica R. Malabiga - Backend Developer
-Raindale Cleive S. Marquez - Backend Developer
-Francine Isabel Murro - Front-end Developer
+- **Aneglica R. Malabiga** - Back-end Developer
+- **Raindale Cleive S. Marquez** - Back-end Developer
+- **Francine Isabel Murro** - Front-end Developer
 
